@@ -26,7 +26,7 @@ const karthik = {
 
 ### ⏳ My legendary build process
 
-<img src="./assets/deadline.gif" width="100%" alt="Slow start, big rush, shipped on time" />
+<img src="./assets/deadline.svg" width="100%" alt="Slow start, big rush, shipped on time" />
 
 > **Delayed? Sometimes. Late? Never.**
 
