@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" width="200" height="230" role="img" aria-label="Email">
+<style>
+.f{animation:f 4s ease-in-out 0.5s infinite}@keyframes f{0%,60%,100%{transform:translateY(0)}70%{transform:translateY(-12px)}80%{transform:translateY(0)}87%{transform:translateY(-5px)}}
+.s{animation:s 4s ease-in-out 0.5s infinite}@keyframes s{0%,55%{transform:translateX(-140px)}85%,100%{transform:translateX(160px)}}
+.r{transform-origin:100px 90px;animation:r 2s ease-out 0.5s infinite}@keyframes r{from{transform:scale(1);opacity:.7}to{transform:scale(1.28);opacity:0}}
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+</style>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#fb7185"/><stop offset="1" stop-color="#f59e0b"/></linearGradient><clipPath id="c"><rect x="35" y="25" width="130" height="130" rx="32"/></clipPath></defs>
+<rect width="200" height="230" rx="24" fill="#0b1020"/>
+<g class="f"><rect class="r" x="35" y="25" width="130" height="130" rx="32" fill="none" stroke="#f59e0b" stroke-width="3"/>
+<rect x="35" y="25" width="130" height="130" rx="32" fill="url(#g)"/>
+<g clip-path="url(#c)"><path class="s" d="M70 20h26l-40 150h-26z" fill="#fff" opacity=".28"/></g><g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="64" y="66" width="72" height="50" rx="8"/><path d="M68 72l32 25 32-25"/></g></g>
+<text x="100" y="188" font-size="22" font-weight="700" fill="#f1f5f9">Email</text>
+<text x="100" y="212" font-size="15" fill="#94a3b8">say hi</text></svg>

@@ -2,10 +2,18 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Karthik, developer and designer" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kaxick.webflow.io-7c5cff?style=for-the-badge&logo=webflow&logoColor=white)](https://kaxick.webflow.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/karthik-tn-developer)
-[![Instagram](https://img.shields.io/badge/Instagram-_karthik__tn-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_karthik_tn)
-[![Email](https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthiktn701@gmail.com)
+<details>
+<summary><b>🔒 Tap to unlock my phone</b></summary>
+<br>
+
+<a href="https://kaxick.webflow.io/"><img src="./assets/portfolio.svg" width="23%" alt="Portfolio"></a>
+<a href="mailto:karthiktn701@gmail.com"><img src="./assets/email.svg" width="23%" alt="Email"></a>
+<a href="https://www.linkedin.com/in/karthik-tn-developer"><img src="./assets/linkedin.svg" width="23%" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/_karthik_tn"><img src="./assets/instagram.svg" width="23%" alt="Instagram"></a>
+
+<sub>Tap an app to open it 👆</sub>
+
+</details>
 
 </div>
 
