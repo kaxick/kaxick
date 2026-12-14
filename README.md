@@ -5,11 +5,9 @@
 <br>
 
 <a href="https://kaxick.webflow.io/"><img src="./assets/portfolio.svg" width="15%" alt="Portfolio"></a>
-<a href="mailto:karthiktn701@gmail.com"><img src="./assets/email.svg" width="15%" alt="Email"></a>
+<a href="mailto:karthik89225@gmail.com"><img src="./assets/email.svg" width="15%" alt="Email"></a>
 <a href="https://www.linkedin.com/in/karthik-tn-developer"><img src="./assets/linkedin.svg" width="15%" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/_karthik_tn"><img src="./assets/instagram.svg" width="15%" alt="Instagram"></a>
-
-<sub>Tap an app to open it 👆</sub>
+<a href="https://www.instagram.com/kaxick"><img src="./assets/instagram.svg" width="15%" alt="Instagram"></a>
 
 
 </div>
